@@ -1,0 +1,35 @@
+.ts-preview {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px;
+  background: var(--color-bg-subtle);
+}
+
+.ts-preview__header {
+  margin-bottom: 20px;
+}
+
+.ts-preview__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 900px;
+}
+
+.ts-preview__block {
+  padding: 16px;
+}
+
+.ts-preview__block-title {
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.6875rem;
+}
+
+.ts-preview__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}

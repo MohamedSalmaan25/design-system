@@ -9,8 +9,8 @@
     "clean": "rm -rf storybook-static"
   },
   "dependencies": {
-    "@mohamed-salmaan/tokens": "workspace:*",
-    "@mohamedsalmaan/design-system": "workspace:*"
+    "@liteui/tokens": "workspace:*",
+    "@liteui/core": "workspace:*"
   },
   "devDependencies": {
     "@storybook/addon-a11y": "^8.6.0",

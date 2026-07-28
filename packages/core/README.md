@@ -1,11 +1,11 @@
-# @mohamedsalmaan/design-system
+# @liteui/core
 
 A modern, lightweight React component library with built-in dark mode support, zero runtime styling cost, and comprehensive TypeScript types.
 
-[![npm version](https://img.shields.io/npm/v/@mohamedsalmaan/design-system?color=blue&label=npm)](https://www.npmjs.com/package/@mohamedsalmaan/design-system)
+[![npm version](https://img.shields.io/npm/v/@liteui/core?color=blue&label=npm)](https://www.npmjs.com/package/@liteui/core)
 [![CI](https://github.com/MohamedSalmaan25/design-system/actions/workflows/ci.yml/badge.svg)](https://github.com/MohamedSalmaan25/design-system/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![npm downloads](https://img.shields.io/npm/dm/@mohamedsalmaan/design-system?color=blue)](https://www.npmjs.com/package/@mohamedsalmaan/design-system)
+[![npm downloads](https://img.shields.io/npm/dm/@liteui/core?color=blue)](https://www.npmjs.com/package/@liteui/core)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-blue)](https://www.typescriptlang.org/)
 [![pnpm](https://img.shields.io/badge/pnpm-workspaces-orange)](https://pnpm.io/)
 
@@ -27,15 +27,15 @@ A modern, lightweight React component library with built-in dark mode support, z
 ## Installation
 
 ```bash
-npm install @mohamedsalmaan/design-system
+npm install @liteui/core
 ```
 
 ```bash
-yarn add @mohamedsalmaan/design-system
+yarn add @liteui/core
 ```
 
 ```bash
-pnpm add @mohamedsalmaan/design-system
+pnpm add @liteui/core
 ```
 
 ---
@@ -43,8 +43,8 @@ pnpm add @mohamedsalmaan/design-system
 ## Quick Start
 
 ```tsx
-import { Button, Typography, ThemeProvider } from '@mohamedsalmaan/design-system'
-import '@mohamedsalmaan/design-system/styles.css'
+import { Button, Typography, ThemeProvider } from '@liteui/core'
+import '@liteui/core/styles.css'
 
 function App() {
   return (
@@ -65,7 +65,7 @@ function App() {
 Wrap your app with `ThemeProvider` and use the `useTheme` hook to toggle:
 
 ```tsx
-import { ThemeProvider, useTheme, Button } from '@mohamedsalmaan/design-system'
+import { ThemeProvider, useTheme, Button } from '@liteui/core'
 
 function ToggleButton() {
   const { theme, toggleTheme } = useTheme()
@@ -143,7 +143,7 @@ pnpm turbo run typecheck
 design-system/
 ├── packages/
 │   ├── tokens/          # Design tokens (colors, spacing, typography as CSS vars)
-│   └── core/            # React components (published as @mohamedsalmaan/design-system)
+│   └── core/            # React components (published as @liteui/core)
 ├── apps/
 │   └── storybook/       # Component preview at localhost:6006
 ├── .github/workflows/   # CI / Release automation

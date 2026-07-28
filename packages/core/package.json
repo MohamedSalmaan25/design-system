@@ -1,5 +1,5 @@
 {
-  "name": "@mohamedsalmaan/design-system",
+  "name": "@liteui/core",
   "version": "0.2.0",
   "license": "MIT",
   "description": "A modern, lightweight React component library with dark mode support",
@@ -51,7 +51,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.25.0",
-    "@mohamed-salmaan/tokens": "workspace:*",
+    "@liteui/tokens": "workspace:*",
     "@storybook/react": "^8.6.18",
     "@testing-library/jest-dom": "^6.6.0",
     "@testing-library/react": "^16.3.0",

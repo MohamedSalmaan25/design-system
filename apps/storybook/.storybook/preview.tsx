@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Preview } from '@storybook/react'
-import '@mohamed-salmaan/tokens/styles.css'
+import '@liteui/tokens/styles.css'
 
 const preview: Preview = {
   parameters: {

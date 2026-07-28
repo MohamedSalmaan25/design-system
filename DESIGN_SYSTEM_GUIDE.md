@@ -2,7 +2,7 @@
 
 ## What We Built
 
-A React component library published as an npm package (`@mohamedsalmaan/design-system`) that you can install in any project and get consistent UI components.
+A React component library published as an npm package (`@liteui/core`) that you can install in any project and get consistent UI components.
 
 **Current components:** Button (4 variants x 5 colors x 3 sizes + loading/icons) and Typography (10 variants)
 
@@ -85,19 +85,19 @@ The CSS is imported for side effects only (the file is bundled into `styles.css`
    └── index.css.map     # Sourcemap
    ```
 
-**Why two CSS imports?** The consumer only needs one: `import '@mohamedsalmaan/design-system/styles.css'`. This gives them the CSS variables (tokens) + component styles together.
+**Why two CSS imports?** The consumer only needs one: `import '@liteui/core/styles.css'`. This gives them the CSS variables (tokens) + component styles together.
 
 ---
 
 ## How Consumers Use It
 
 ```bash
-npm install @mohamedsalmaan/design-system
+npm install @liteui/core
 ```
 
 ```tsx
-import { Button, Typography, ThemeProvider } from '@mohamedsalmaan/design-system'
-import '@mohamedsalmaan/design-system/styles.css'
+import { Button, Typography, ThemeProvider } from '@liteui/core'
+import '@liteui/core/styles.css'
 
 function App() {
   return (
@@ -146,7 +146,7 @@ The consumer gets:
 
 ```bash
 # 1. Build
-pnpm --filter @mohamedsalmaan/design-system build
+pnpm --filter @liteui/core build
 
 # 2. Publish
 cd packages/core
@@ -155,8 +155,8 @@ npm publish --access public
 
 **What gets published:** Only the `dist/` folder and `package.json` (configured via `"files": ["dist"]` in package.json). The source code, tests, and node_modules stay local.
 
-**Scoped packages:** `@mohamedsalmaan/design-system` is a scoped package. Scoped packages require:
-- The scope (`@mohamedsalmaan`) must match your npm username or org
+**Scoped packages:** `@liteui/core` is a scoped package. Scoped packages require:
+- The scope (`@liteui`) must match your npm username or org
 - `--access public` flag (scoped packages are private by default)
 - 2FA handling: either OTP or a granular access token with "bypass 2FA"
 
@@ -174,11 +174,11 @@ pnpm --filter storybook dev          # Start Storybook at localhost:6006
 pnpm turbo run build                 # Build all packages
 
 # Test
-pnpm --filter @mohamedsalmaan/design-system test
+pnpm --filter @liteui/core test
 
 # Publish new version
 # 1. Update version in packages/core/package.json
-# 2. pnpm --filter @mohamedsalmaan/design-system build
+# 2. pnpm --filter @liteui/core build
 # 3. cd packages/core && npm publish --access public
 ```
 
@@ -197,6 +197,6 @@ pnpm --filter @mohamedsalmaan/design-system test
 
 3. Export from `packages/core/src/components/index.ts`
 
-4. Build & test: `pnpm turbo run build && pnpm --filter @mohamedsalmaan/design-system test`
+4. Build & test: `pnpm turbo run build && pnpm --filter @liteui/core test`
 
 5. Bump version, publish

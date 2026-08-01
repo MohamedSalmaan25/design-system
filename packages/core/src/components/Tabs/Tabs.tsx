@@ -10,6 +10,8 @@ import {
   type HTMLAttributes,
   type KeyboardEvent,
   type ReactElement,
+  type ForwardRefExoticComponent,
+  type RefAttributes,
 } from 'react'
 import { cn } from '../../utils/cn.js'
 import './Tabs.css'
@@ -198,5 +200,9 @@ const TabPanel = forwardRef<ElementRef<'div'>, TabPanelProps>(
 
 TabPanel.displayName = 'Tab.Panel'
 
-export { Tabs, Tab, TabPanel }
+const TabsWithSub = Tabs as unknown as ForwardRefExoticComponent<TabsProps & RefAttributes<HTMLDivElement>> & { Tab: typeof Tab; TabPanel: typeof TabPanel }
+TabsWithSub.Tab = Tab
+TabsWithSub.TabPanel = TabPanel
+
+export { TabsWithSub as Tabs, Tab, TabPanel }
 export type { TabsProps, TabProps, TabPanelProps, TabsOrientation, TabsVariant }

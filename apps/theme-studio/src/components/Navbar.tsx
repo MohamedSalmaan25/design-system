@@ -14,13 +14,14 @@ export function Navbar() {
     <Box className="ts-navbar">
       <Container maxWidth="lg">
         <Box className="ts-navbar__inner">
-          <NavLink to="/" style={{ textDecoration: 'none', display: 'flex', alignItems: 'center', gap: 8 }}>
-            <Box className="ts-navbar__logo-icon">TS</Box>
-            <Typography variant="h6" style={{ margin: 0 }}>Theme Studio</Typography>
+          <NavLink to="/" style={{ textDecoration: 'none', display: 'flex', alignItems: 'center', gap: 12 }}>
+            <img src="/logo.png" alt="Lite UI Logo" style={{ height: '40px', width: 'auto' }} />
+            <Typography variant="h6" style={{ margin: 0, fontWeight: 600 }}>Theme Studio</Typography>
           </NavLink>
           <Box className="ts-navbar__nav">
             <NavLink to="/" end style={({ isActive }) => linkStyle(isActive)}>Home</NavLink>
             <NavLink to="/theme-studio" style={({ isActive }) => linkStyle(isActive)}>Theme Studio</NavLink>
+            <NavLink to="/usage-guide" style={({ isActive }) => linkStyle(isActive)}>Usage Guide</NavLink>
             <NavLink to="/about" style={({ isActive }) => linkStyle(isActive)}>About</NavLink>
             <NavLink to="/contact" style={({ isActive }) => linkStyle(isActive)}>Contact</NavLink>
           </Box>

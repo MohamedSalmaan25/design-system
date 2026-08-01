@@ -286,6 +286,62 @@ body {
   padding: 4px 16px 12px;
 }
 
+/* ─── Usage Guide Page ─── */
+
+.ts-page__section {
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.ts-page__steps {
+  margin: 12px 0;
+  padding-left: 20px;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: var(--color-text-muted);
+}
+
+.ts-page__steps li {
+  margin-bottom: 4px;
+}
+
+.ts-page__code {
+  margin-top: 12px;
+  border-radius: var(--radius-md);
+  background: #0f172a;
+  overflow: hidden;
+}
+
+.ts-page__code-label {
+  padding: 6px 12px;
+  font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  font-size: 0.6875rem;
+  color: #94a3b8;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.ts-page__code pre {
+  margin: 0;
+  padding: 12px;
+  overflow-x: auto;
+}
+
+.ts-page__code code {
+  font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: #e2e8f0;
+}
+
+.ts-page__section code {
+  font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  font-size: 0.8125rem;
+  background: var(--color-bg-muted);
+  border-radius: 4px;
+  padding: 1px 4px;
+  color: var(--color-text);
+}
+
 /* ─── Controls ─── */
 
 .ts-control {

@@ -23,7 +23,7 @@ export function LandingPage() {
             <Button variant="solid" color="primary" size="lg" onClick={() => navigate('/theme-studio')}>
               Start Building
             </Button>
-            <Button variant="outline" color="primary" size="lg" onClick={() => navigate('/about')}>
+            <Button variant="outline" color="primary" size="lg" onClick={() => navigate('/usage-guide')}>
               Learn More
             </Button>
           </Box>

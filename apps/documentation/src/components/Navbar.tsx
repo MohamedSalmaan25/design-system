@@ -1,7 +1,11 @@
 import { NavLink } from 'react-router-dom'
-import { Box, Container, Button, Typography } from '@liteui/core'
+import { Box } from '@liteui/core'
 
-export function Navbar() {
+interface NavbarProps {
+  onMenuClick?: () => void
+}
+
+export function Navbar({ onMenuClick }: NavbarProps) {
   return (
     <Box className="doc-navbar">
       <Box className="doc-navbar__inner">
@@ -19,6 +23,11 @@ export function Navbar() {
             Theming
           </NavLink>
         </Box>
+        <button type="button" className="doc-navbar__menu-btn" onClick={onMenuClick} aria-label="Open menu">
+          <span />
+          <span />
+          <span />
+        </button>
       </Box>
     </Box>
   )

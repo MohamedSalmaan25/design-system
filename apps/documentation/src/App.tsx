@@ -1,6 +1,8 @@
-import { BrowserRouter, Routes, Route, Outlet } from 'react-router-dom'
+import { useEffect, useState, type ReactNode } from 'react'
+import { BrowserRouter, Routes, Route, Outlet, useLocation } from 'react-router-dom'
 import { Navbar } from './components/Navbar'
 import { Sidebar } from './components/Sidebar'
+import { MobileDrawer } from './components/MobileDrawer'
 import { Footer } from './components/Footer'
 import { Home } from './pages/Home'
 import { GettingStarted } from './pages/GettingStarted'
@@ -29,18 +31,32 @@ import { TabsDoc } from './pages/tabs'
 import { TooltipDoc } from './pages/tooltip'
 import { AccordionDoc } from './pages/accordion'
 
-function DocsLayout() {
+function Shell({ children }: { children: ReactNode }) {
+  const [menuOpen, setMenuOpen] = useState(false)
+  const location = useLocation()
+
+  useEffect(() => {
+    setMenuOpen(false)
+  }, [location.pathname])
+
   return (
     <>
-      <Navbar />
-      <div className="doc-layout">
-        <Sidebar />
-        <main className="doc-content">
-          <Outlet />
-        </main>
-      </div>
+      <Navbar onMenuClick={() => setMenuOpen(true)} />
+      {children}
       <Footer />
+      <MobileDrawer open={menuOpen} onClose={() => setMenuOpen(false)} />
     </>
+  )
+}
+
+function DocsLayout() {
+  return (
+    <div className="doc-layout">
+      <Sidebar />
+      <main className="doc-content">
+        <Outlet />
+      </main>
+    </div>
   )
 }
 
@@ -48,8 +64,8 @@ export function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<><Navbar /><Home /><Footer /></>} />
-        <Route element={<DocsLayout />}>
+        <Route path="/" element={<Shell><Home /></Shell>} />
+        <Route element={<Shell><DocsLayout /></Shell>}>
           <Route path="/getting-started" element={<GettingStarted />} />
           <Route path="/theming" element={<Theming />} />
           <Route path="/components" element={<Components />} />

@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { ThemeStoreProvider, useThemeStore } from '../utils/themeStore'
 import { downloadCss } from '../utils/exportCss'
 import { defaultTheme } from '../utils/themeDefaults'
@@ -176,10 +177,28 @@ function ControlPanel() {
 }
 
 export function ThemeStudioPage() {
+  const [mobileView, setMobileView] = useState<'controls' | 'preview'>('controls')
+
   return (
     <ThemeStoreProvider>
       <ThemeVarsInjector />
-      <div className="ts-layout">
+      <div className="ts-mobile-tabs">
+        <button
+          type="button"
+          className={`ts-mobile-tabs__btn${mobileView === 'controls' ? ' ts-mobile-tabs__btn--active' : ''}`}
+          onClick={() => setMobileView('controls')}
+        >
+          Controls
+        </button>
+        <button
+          type="button"
+          className={`ts-mobile-tabs__btn${mobileView === 'preview' ? ' ts-mobile-tabs__btn--active' : ''}`}
+          onClick={() => setMobileView('preview')}
+        >
+          Preview
+        </button>
+      </div>
+      <div className={`ts-layout${mobileView === 'preview' ? ' ts-layout--preview' : ''}`}>
         <ControlPanel />
         <PreviewGrid />
       </div>
